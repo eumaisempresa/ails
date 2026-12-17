@@ -6,7 +6,7 @@
   <meta name="description" content="Aviso de Privacidade da EU+ Empresa, do Eu na Universidade e das Trilhas de Formação EU+.">
   <title>Aviso de Privacidade · Ecossistema EU+</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <style>
     :root{--bg:#060e18;--card:#0a1624;--gold:#c4974a;--text:#eef0f2;--soft:#c9d4df;--muted:#91a1b2;--line:rgba(196,151,74,.22)}
     *{box-sizing:border-box}
@@ -37,11 +37,11 @@
     </header>
     <article>
       <h1>Aviso de Privacidade</h1>
-      <p class="version">Aviso provisório publicado · versão 1.2 · 16 de dezembro de 2026</p>
+      <p class="version">Política de Privacidade · versão 1.3 · 16 de dezembro de 2026</p>
       <p>Este Aviso explica como a EU⁺ Empresa, integrante do Ecossistema EU⁺, trata dados pessoais nas soluções Eu na Universidade e Trilhas de Formação EU+. A ideia é informar de forma simples quais dados são usados, para quê, onde ficam e como você pode exercer seus direitos.</p>
 
       <h2>1. Quem trata os dados</h2>
-      <p>A EU⁺ Empresa é a responsável operacional pelas soluções descritas neste Aviso. Para dúvidas ou solicitações sobre privacidade, escreva para <a href="mailto:eumaisempresa@gmail.com">eumaisempresa@gmail.com</a>. O canal geral da empresa também está disponível pelo WhatsApp <a href="https://wa.me/5527998131806" target="_blank" rel="noopener">(27) 99813-1806</a>.</p>
+      <p>O controlador dos tratamentos abrangidos por esta Política é <strong>Bruno Rodrigo dos Santos Vieira</strong>, pessoa física, com endereço em <strong>Serra, Espírito Santo, Brasil, CEP 29165-752</strong>. Não há CNPJ informado para este controlador. Para dúvidas ou solicitações sobre privacidade, escreva para <a href="mailto:eumaisempresa@gmail.com">eumaisempresa@gmail.com</a>. O canal geral anteriormente informado permanece disponível pelo WhatsApp <a href="https://wa.me/5527998131806" target="_blank" rel="noopener">(27) 99813-1806</a>.</p>
 
       <h2>2. Quais dados podem ser tratados</h2>
       <h3>Trilhas EU+ · acesso temporário por e-mail</h3>
@@ -67,31 +67,43 @@
       <p>O cadastro é opcional. Depois de validar o e-mail, a pessoa pode informar primeiro nome, cargo atual, cargo desejado e, se quiser, WhatsApp, marcar o consentimento para salvar o progresso e criar uma conta. Com esse consentimento, a conta pode guardar o perfil, progresso, Books, respostas e textos, certificados e dados de continuidade para retomada em outros dispositivos. Os registros são armazenados nas abas EU_MF_* do Google Sheets administrado pela EU+ Empresa. O e-mail precisa ser o mesmo que foi validado.</p>
       <p>O envio de novidades é um consentimento separado, opcional e revogável; não é necessário para acessar, estudar, salvar o progresso ou emitir o certificado. O certificado local de conclusão continua disponível sem cadastro, depois que as atividades exigidas forem concluídas. O login Google foi removido; usar Google Apps Script, Google Sheets, CacheService ou MailApp como infraestrutura não significa entrar com uma Conta Google.</p>
 
-      <h2>4. Para que usamos os dados</h2>
+      <h2>4. EU+ Executivo — fluxo ainda em preparação</h2>
+      <p>Esta seção descreve separadamente um fluxo planejado do <strong>EU+ Executivo</strong>. As funcionalidades aqui descritas ainda estão em preparação; a publicação desta Política não significa que esse fluxo, seu backend ou sua eliminação automática já estejam implantados.</p>
+      <h3>4.1 Acesso temporário</h3>
+      <p>No desenho proposto, a pessoa informará um e-mail e receberá um código temporário de uso único, válido por 10 minutos. Depois da validação, o passe temporário poderá permitir acesso por 60 dias. Esses prazos são do fluxo proposto e não devem ser lidos como confirmação de implantação.</p>
+      <p>No acesso temporário não haverá conta nem persistência de aprendizagem: Books, respostas, textos e progresso permanecerão apenas na memória da sessão e poderão ser perdidos quando ela for encerrada. Isso não significa ausência absoluta de tratamento técnico: e-mail, hashes, expiração, tentativas, limites de envio e registros necessários à validação poderão ser tratados. O passe, quando implementado, deverá conter somente os dados técnicos necessários ao acesso e ao prazo.</p>
+      <h3>4.2 Cadastro, progresso e novidades</h3>
+      <p>O cadastro e o salvamento de perfil, Books, respostas e progresso dependerão de consentimento específico; a validação do e-mail não será considerada consentimento para cadastro ou persistência de aprendizagem. A opção de receber novidades será separada, opcional e revogável, e não será condição para acesso, estudo ou certificado.</p>
+      <h3>4.3 Certificado e consulta pública</h3>
+      <p>O certificado poderá ser emitido sem conta após as atividades exigidas, mediante consentimento específico para sua emissão. O registro permanente ficará limitado a nome completo impresso, curso, data, código e status. A consulta pública exibirá apenas nome mascarado, curso e data; não exibirá e-mail, respostas, Books, progresso ou outros dados.</p>
+      <h3>4.4 Escopo dos prazos propostos</h3>
+      <p>Para os dados adicionais do cadastro, progresso sincronizado e continuidade do EU+ Executivo, propõe-se a eliminação 180 dias após a última atividade, ressalvadas obrigações legais, defesa de direitos e os registros permanentes do certificado. Esse prazo é uma regra proposta para o fluxo em preparação, não uma declaração de que a eliminação automática já exista: o trigger de eliminação automática ainda não está implantado.</p>
+
+      <h2>5. Para que usamos os dados</h2>
       <p>O e-mail e o código são usados para validar o acesso temporário e liberar a interface por 60 dias. O token assinado permite verificar esse prazo e a frente correspondente. Se a pessoa escolher retomar uma conta, o hash do e-mail é usado para localizar essa conta; se escolher cadastrar-se, o e-mail validado é conferido antes de criar o perfil. O perfil e as atividades são usados para salvar e restaurar o andamento consentido. A preferência de novidades é registrada separadamente; no momento, o backend não envia essas mensagens.</p>
 
-      <h2>5. Onde os dados ficam e com quem podem ser compartilhados</h2>
+      <h2>6. Onde os dados ficam e com quem podem ser compartilhados</h2>
       <p>O código temporário, seus hashes, tentativas, prazos e limites ficam em cache temporária do Apps Script; o código em si é enviado por e-mail pelo MailApp. O token de acesso fica no armazenamento local do navegador. No cadastro opcional, perfil, consentimentos, sessões e atividades ficam nas abas EU_MF_* do Google Sheets. As páginas e os materiais são hospedados como arquivos estáticos.</p>
       <p>O login Google não é usado nem solicitado. Google Apps Script, Google Sheets, CacheService e MailApp continuam sendo fornecedores de infraestrutura e podem tratar dados técnicos necessários à operação. A lista completa de fornecedores, seus papéis e eventual transferência internacional deve ser confirmada antes da publicação definitiva deste Aviso.</p>
 
-      <h2>6. Consentimentos, mensagens e segurança</h2>
+      <h2>7. Consentimentos, mensagens e segurança</h2>
       <p>O acesso por código não significa consentimento para criar conta, salvar andamento ou receber novidades. Para criar a conta e guardar perfil, progresso, Books, respostas e textos, a pessoa precisa marcar o consentimento específico de salvamento. A autorização para novidades é uma escolha independente, vem desmarcada e pode ser retirada na própria interface da conta. O backend registra a escolha e sua data, mas ainda não está configurado para enviar novidades.</p>
       <p>O código temporário é de uso único, expira em 10 minutos e tem limites de tentativa e envio. O token de acesso é assinado, vinculado a uma frente e expira após 60 dias. Esses controles protegem o fluxo da interface, mas não impedem o acesso direto aos arquivos estáticos dos cursos. Mensagens operacionais de código são diferentes de novidades.</p>
 
-      <h2>7. Retenção, acesso e exclusão</h2>
-      <p>O código e seus dados associados expiram ou são removidos da cache temporária conforme os prazos técnicos acima. O token de acesso vence após 60 dias. A sessão persistente da conta expira para autenticação após até 365 dias contados de sua criação; isso não define por quanto tempo o perfil, progresso, Books, respostas, textos, certificados e consentimentos ficam armazenados. O prazo de retenção desses dados da conta ainda não foi definido e precisa ser estabelecido antes da publicação.</p>
+      <h2>8. Retenção, acesso e exclusão</h2>
+      <p>O código e seus dados associados expiram ou são removidos da cache temporária conforme os prazos técnicos acima. O token de acesso vence após 60 dias. A sessão persistente da conta expira para autenticação após até 365 dias contados de sua criação; isso não define por quanto tempo o perfil, progresso, Books, respostas, textos, certificados e consentimentos ficam armazenados. Para as Trilhas EU+ atuais, o prazo de retenção desses dados da conta permanece não definido nesta Política; a proposta de 180 dias após a última atividade aplica-se somente ao fluxo EU+ Executivo em preparação, conforme a seção 4.</p>
       <p>Você pode pedir confirmação do tratamento, acesso, correção, informação sobre compartilhamento, portabilidade quando aplicável, eliminação nos casos previstos na LGPD ou retirada de consentimento pelo e-mail <a href="mailto:eumaisempresa@gmail.com">eumaisempresa@gmail.com</a>. Apagar dados do navegador remove apenas a cópia local; isso não apaga os dados da conta. Para excluir ou corrigir os registros persistentes, use o canal de privacidade.</p>
 
-      <h2>8. Crianças e adolescentes</h2>
+      <h2>9. Crianças e adolescentes</h2>
       <p>A idade mínima de uso e os procedimentos específicos para crianças e adolescentes precisam ser definidos antes da publicação definitiva. Se uma solução for destinada a esse público, serão adotadas as informações e salvaguardas apropriadas ao melhor interesse da criança ou do adolescente.</p>
 
-      <h2>9. Atualizações</h2>
+      <h2>10. Atualizações</h2>
       <p>Este Aviso pode ser atualizado quando as soluções, os fornecedores ou as finalidades mudarem. A versão vigente, com sua data de atualização, ficará disponível nesta página. Mudanças relevantes serão comunicadas de forma clara, especialmente quando afetarem um consentimento já concedido.</p>
 
-      <h2>10. Referências oficiais</h2>
+      <h2>11. Referências oficiais</h2>
       <p>Este Aviso considera os princípios e direitos previstos na <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener">Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)</a>. A <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados" target="_blank" rel="noopener">ANPD explica os direitos dos titulares de dados</a>.</p>
 
-      <div class="notice"><strong>Aviso provisório publicado; permanecem pendências para a versão definitiva.</strong> Antes de aprovar, definir o prazo de retenção dos dados de conta, confirmar a identificação jurídica do controlador, as regras para menores, fornecedores e transferências internacionais, e validar os canais de acesso, correção e exclusão. O gate atual é somente de interface enquanto os materiais permanecerem em URLs estáticas.</div>
+      <div class="notice"><strong>Atualização da Política · versão 1.3.</strong> Permanecem ressalvas sobre regras para menores, fornecedores e transferências internacionais, e sobre a validação dos canais de acesso, correção e exclusão. No EU+ Executivo, o fluxo, o cadastro, o certificado guest e o trigger de eliminação automática ainda estão em preparação; o gate das Trilhas atuais continua sendo somente de interface enquanto os materiais permanecerem em URLs estáticas.</div>
     </article>
     <footer>Ecossistema EU⁺ · EU⁺ Empresa · Eu na Universidade · Trilhas de Formação EU⁺</footer>
   </div>
